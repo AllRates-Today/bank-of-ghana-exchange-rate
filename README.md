@@ -32,52 +32,52 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-15 by Bank of Ghana — 42 rates. Updated 2026-12-16.</summary>
+<summary>Table as text: published 2026-12-16 by Bank of Ghana — 42 rates. Updated 2026-12-16.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | GHS | buy | 7.6616 |
-| AUD | GHS | middle | 7.6658 |
-| AUD | GHS | sell | 7.6699 |
-| CAD | GHS | buy | 8.2568 |
-| CAD | GHS | middle | 8.2606 |
-| CAD | GHS | sell | 8.2644 |
-| CHF | GHS | buy | 13.7026 |
-| CHF | GHS | middle | 13.7088 |
-| CHF | GHS | sell | 13.715 |
-| CNY | GHS | buy | 1.7749 |
-| CNY | GHS | middle | 1.7758 |
-| CNY | GHS | sell | 1.7766 |
-| DKK | GHS | buy | 1.7104 |
-| DKK | GHS | middle | 1.7112 |
-| DKK | GHS | sell | 1.7119 |
-| EUR | GHS | buy | 12.7862 |
-| EUR | GHS | middle | 12.792 |
-| EUR | GHS | sell | 12.7978 |
-| GBP | GHS | buy | 15.2743 |
-| GBP | GHS | middle | 15.2826 |
-| GBP | GHS | sell | 15.2908 |
-| JPY | GHS | buy | 0.0734 |
-| JPY | GHS | middle | 0.0735 |
-| JPY | GHS | sell | 0.0735 |
-| NOK | GHS | buy | 1.1786 |
-| NOK | GHS | middle | 1.1791 |
-| NOK | GHS | sell | 1.1796 |
-| NZD | GHS | buy | 6.3709 |
-| NZD | GHS | middle | 6.3751 |
-| NZD | GHS | sell | 6.3793 |
-| SEK | GHS | buy | 1.1279 |
-| SEK | GHS | middle | 1.1284 |
-| SEK | GHS | sell | 1.1289 |
-| USD | GHS | buy | 11.8941 |
-| USD | GHS | middle | 11.9 |
-| USD | GHS | sell | 11.906 |
-| WAU | GHS | buy | 0.012 |
-| WAU | GHS | middle | 0.012 |
-| WAU | GHS | sell | 0.012 |
-| ZAR | GHS | buy | 0.6756 |
-| ZAR | GHS | middle | 0.6758 |
-| ZAR | GHS | sell | 0.676 |
+| AUD | GHS | buy | 7.637 |
+| AUD | GHS | middle | 7.6416 |
+| AUD | GHS | sell | 7.6461 |
+| CAD | GHS | buy | 8.2641 |
+| CAD | GHS | middle | 8.2678 |
+| CAD | GHS | sell | 8.2715 |
+| CHF | GHS | buy | 13.7014 |
+| CHF | GHS | middle | 13.7071 |
+| CHF | GHS | sell | 13.7127 |
+| CNY | GHS | buy | 1.783 |
+| CNY | GHS | middle | 1.7837 |
+| CNY | GHS | sell | 1.7843 |
+| DKK | GHS | buy | 1.7083 |
+| DKK | GHS | middle | 1.709 |
+| DKK | GHS | sell | 1.7097 |
+| EUR | GHS | buy | 12.7712 |
+| EUR | GHS | middle | 12.7766 |
+| EUR | GHS | sell | 12.7819 |
+| GBP | GHS | buy | 15.2374 |
+| GBP | GHS | middle | 15.245 |
+| GBP | GHS | sell | 15.2526 |
+| JPY | GHS | buy | 0.0738 |
+| JPY | GHS | middle | 0.0738 |
+| JPY | GHS | sell | 0.0738 |
+| NOK | GHS | buy | 1.1765 |
+| NOK | GHS | middle | 1.177 |
+| NOK | GHS | sell | 1.1774 |
+| NZD | GHS | buy | 6.3616 |
+| NZD | GHS | middle | 6.3656 |
+| NZD | GHS | sell | 6.3695 |
+| SEK | GHS | buy | 1.1215 |
+| SEK | GHS | middle | 1.1219 |
+| SEK | GHS | sell | 1.1223 |
+| USD | GHS | buy | 11.964 |
+| USD | GHS | middle | 11.97 |
+| USD | GHS | sell | 11.976 |
+| WAU | GHS | buy | 0.0119 |
+| WAU | GHS | middle | 0.0119 |
+| WAU | GHS | sell | 0.0119 |
+| ZAR | GHS | buy | 0.6742 |
+| ZAR | GHS | middle | 0.6744 |
+| ZAR | GHS | sell | 0.6745 |
 
 </details>
 
